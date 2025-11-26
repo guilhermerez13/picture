@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Nome | Fotografia</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">Seu Nome Fotografia</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    
+                    <li>
+                        <a href="#" id="cart-icon">
+                            <i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Capturando Momentos, Criando Memórias</h1>
+                <p>Fotografia de casamentos, ensaios e eventos especiais.</p>
+                <a href="#contato" class="btn">Solicite um Orçamento</a>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <h2>Portfólio</h2>
+                <p class="subtitle">Uma seleção dos meus trabalhos favoritos.</p>
+                
+                <div class="gallery-grid">
+                    <a href="casamento-ana-leo.html" class="gallery-item">
+                        <img src="/assets/guilherme.jpg" alt="Capa do álbum Casamento Ana & Léo">
+                        <div class="overlay"><span>Casamento Ana & Léo</span></div>
+                    </a>
+
+                    <a href="ensaio-gestante.html" class="gallery-item">
+                        <img src="/assets/guilherme.jpg" alt="Capa do álbum Ensaio Gestante">
+                        <div class="overlay"><span>Ensaio Gestante</span></div>
+                    </a>
+
+                    <a href="aniversario-15-anos.html" class="gallery-item">
+                        <img src="/assets/guilherme.jpg" alt="Capa do álbum Aniversário de 15 Anos">
+                        <div class="overlay"><span>Aniversário de 15 Anos</span></div>
+                    </a>
+
+                    <a href="ensaio-familia.html" class="gallery-item">
+                        <img src="/assets/guilherme.jpg" alt="Capa do álbum Ensaio de Família">
+                        <div class="overlay"><span>Ensaio de Família</span></div>
+                    </a>
+
+                    <a href="casamento-praia.html" class="gallery-item">
+                        <img src="/assets/guilherme.jpg" alt="Capa do álbum Casamento na Praia">
+                        <div class="overlay"><span>Casamento na Praia</span></div>
+                    </a>
+
+                    <a href="retratos-corporativos.html" class="gallery-item">
+                        <img src="/assets/guilherme.jpg" alt="Capa do álbum Retratos Corporativos">
+                        <div class="overlay"><span>Retratos Corporativos</span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="sobre" class="about">
+            <div class="container">
+                <img src="/assets/file.png" alt="Foto do fotógrafo" class="profile-pic">
+                <h2>Sobre Mim</h2>
+                <p>Olá! Sou [Seu Nome], um fotógrafo apaixonado por contar histórias através das lentes. Minha missão é eternizar os momentos mais preciosos da sua vida com sensibilidade e um olhar artístico. Acredito que cada clique é uma oportunidade de revelar a beleza única de cada pessoa e de cada momento.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato" class="main-footer">
+        <div class="container">
+            <h2>Vamos conversar?</h2>
+            <p>Estou disponível para novos projetos. Entre em contato para agendarmos um café e falarmos sobre o seu evento.</p>
+            <p><strong>Email:</strong> seu.email@exemplo.com</p>
+            <p><strong>Telefone:</strong> (XX) 99999-9999</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+            </div>
+            <p class="copyright">&copy; 2025 Seu Nome Fotografia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <button id="close-cart-btn" class="close-cart-btn">&times;</button>
+        <h2>Meu Carrinho</h2>
+        <div id="cart-items" class="cart-items-container">
+            </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

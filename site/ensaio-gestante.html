@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ensaio Gestante | Seu Nome Fotografia</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">Seu Nome Fotografia</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="index.html#sobre">Sobre</a></li>
+                    <li><a href="index.html#portfolio">Portfólio</a></li>
+                    <li><a href="index.html#contato">Contato</a></li>
+                    <li>
+                        <a href="#" id="cart-icon">
+                            <i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="album-page">
+            <div class="container">
+                <div class="album-header">
+                    <p class="breadcrumbs"><a href="index.html#portfolio">Portfólio</a> / Ensaio Gestante</p>
+                    <h1>Ensaio Gestante</h1>
+                    <span class="album-date">sexta-feira, 15 de agosto de 2025</span>
+                </div>
+
+                <div class="album-grid">
+                    
+                    <div class="album-photo-card">
+                        <img src="assets/guilherme.jpg" alt="Foto 1 do Ensaio Gestante">
+                        <div class="photo-info">
+                            <span class="photo-id">#342951</span>
+                            <span class="photo-price">R$ 9,00</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="#342951" data-price="9.00">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="album-photo-card">
+                        <img src="assets/casamento-ana-leo/foto_02.jpg" alt="Foto 2 do Ensaio Gestante">
+                        <div class="photo-info">
+                            <span class="photo-id">#342952</span>
+                            <span class="photo-price">R$ 9,00</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="#342952" data-price="9.00">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="album-photo-card">
+                        <img src="assets/casamento-ana-leo/foto_03.jpg" alt="Foto 3 do Ensaio Gestante">
+                        <div class="photo-info">
+                            <span class="photo-id">#342953</span>
+                            <span class="photo-price">R$ 9,00</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="#342953" data-price="9.00">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato" class="main-footer">
+        <div class="container">
+            <h2>Vamos conversar?</h2>
+            <p>Estou disponível para novos projetos. Entre em contato para agendarmos um café e falarmos sobre o seu evento.</p>
+            <p><strong>Email:</strong> seu.email@exemplo.com</p>
+            <p><strong>Telefone:</strong> (XX) 99999-9999</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+            </div>
+            <p class="copyright">&copy; 2025 Seu Nome Fotografia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <button id="close-cart-btn" class="close-cart-btn">&times;</button>
+        <h2>Meu Carrinho</h2>
+        <div id="cart-items" class="cart-items-container">
+            </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

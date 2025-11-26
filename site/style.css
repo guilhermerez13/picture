@@ -1,0 +1,352 @@
+/* RESET BÁSICO E ESTILOS GLOBAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave ao clicar nos links do menu */
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* CABEÇALHO E NAVEGAÇÃO */
+.main-header {
+    background-color: #fff;
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+    position: sticky; /* Mantém o menu fixo no topo */
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-family: 'Playfair Display', serif;
+    text-decoration: none;
+    color: #333;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li {
+    margin-left: 2rem;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    color: #000;
+}
+
+/* SEÇÃO HERO */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('imagens/hero-bg.jpg');
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #333;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+/* ESTILOS DE SEÇÃO PADRÃO */
+section {
+    padding: 6rem 0;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #777;
+    margin-bottom: 4rem;
+}
+
+/* GALERIA DO PORTFÓLIO */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden; /* Esconde o que sobrar da imagem com zoom */
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+    transition: transform 0.4s ease-out;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05); /* Efeito de zoom suave ao passar o mouse */
+}
+
+.gallery-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    opacity: 0; /* Começa invisível */
+    transition: opacity 0.4s ease-out;
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1; /* Aparece ao passar o mouse */
+}
+
+/* SEÇÃO SOBRE */
+.about {
+    background-color: #f9f9f9;
+}
+
+.about .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 2rem;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #555;
+}
+
+/* RODAPÉ */
+.main-footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.main-footer h2 {
+    margin-bottom: 1.5rem;
+}
+
+.main-footer p {
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+.social-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #aaa;
+}
+
+.copyright {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* AJUSTES PARA TELAS MENORES (RESPONSIVIDADE) */
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+    }
+
+    .main-nav ul {
+        margin-top: 1rem;
+    }
+    
+    .main-nav ul li {
+        margin: 0 0.8rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    section {
+        padding: 4rem 0;
+    }
+}
+
+/* ============================================= */
+/* == ESTILOS DA PÁGINA DE ÁLBUM (NOVO CÓDIGO) == */
+/* ============================================= */
+
+/* Pequeno ajuste no link da galeria principal */
+.gallery-item {
+    display: block; /* Garante que a área toda do link seja clicável */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+}
+
+/* Corpo principal da página do álbum */
+.album-page {
+    padding: 4rem 0;
+    background-color: #f9f9f9;
+    text-align: left; /* Alinha o texto à esquerda nesta seção */
+}
+
+/* Cabeçalho do álbum (título, data, etc.) */
+.album-header {
+    margin-bottom: 3rem;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 1.5rem;
+}
+
+.album-header .breadcrumbs {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}
+
+.album-header .breadcrumbs a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.album-header .breadcrumbs a:hover {
+    color: #000;
+}
+
+.album-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.album-header .album-date {
+    font-size: 1rem;
+    color: #777;
+}
+
+/* Grade de fotos do álbum */
+.album-grid {
+    display: grid;
+    /* Cria colunas responsivas: no mínimo 280px de largura */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Cartão individual de cada foto */
+.album-photo-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden; /* Garante que a imagem não passe da borda arredondada */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.album-photo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.album-photo-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Informações abaixo da foto (ID e preço) */
+.photo-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+}
+
+.photo-info .photo-id {
+    font-weight: 700;
+    color: #555;
+}
+
+.photo-info .photo-price {
+    background-color: #333;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 700;
+}
